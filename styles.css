@@ -9,3 +9,49 @@
 @media(max-width:850px){.player-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.game-cover{height:240px}}
 @media(max-width:650px){.player-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.game-cover{height:175px}.game-info{padding:12px}.game-info b{font-size:12px}.game-info small{font-size:7px}}
 @media(max-width:390px){.player-grid{grid-template-columns:1fr}.game-cover{height:230px}.game-info b{font-size:14px}}
+
+.game-cover-gta{object-fit:cover;object-position:center center;background:#111}
+
+.language-toggle{border:1px solid #566057;background:transparent;color:#d3bd89;padding:8px 10px;font:700 10px var(--body);cursor:pointer;letter-spacing:.04em}.language-toggle:hover{background:#29342c}@media(max-width:650px){.site-header nav{gap:8px}.language-toggle{padding:7px 8px}.contact-nav{padding:7px 8px}}
+
+/* Readability and hero breathing room */
+body{font-size:16px}
+.site-header nav{font-size:12px}
+.site-header .brand{font-size:13px}
+.language-toggle{font-size:12px;padding:9px 12px}
+.hero h1{margin-bottom:34px}
+.hero-role{font-size:16px;line-height:1.5}
+.hero-role span{font-size:13px}
+.hero-summary{font-size:15px;line-height:1.7}
+.button,.plain-link{font-size:10px}
+.hero-meta{font-size:9px}
+.eyebrow,.section-index,.card-top,.case-meta,.art-index,.art-bottom,.hero-bottom-rule,.timeline-date,.contact-details,footer>a:last-child{font-size:10px}
+.hero-stats span{font-size:8px}
+.profile-copy,.projects-heading>p,.player-header>p,.contact-section>div:first-child>p{font-size:14px;line-height:1.75}
+.profile-pills span,.transfer-skills span{font-size:10px}
+.case-lede{font-size:14px;line-height:1.7}
+.case-columns p{font-size:12px;line-height:1.75}
+.case-columns h4{font-size:11px}
+.case-tags span{font-size:8px}
+.source-note{font-size:10px;line-height:1.65}
+.timeline-item p:not(.timeline-place){font-size:13px;line-height:1.7}
+.timeline-place{font-size:12px}
+.player-entry b{font-size:16px}
+.game-info span{font-size:8px}
+.game-info small{font-size:10px}
+.toolkit h3{font-size:10px}
+.toolkit p{font-size:13px}
+.contact-details{font-size:10px}
+footer{font-size:10px}
+@media(max-width:650px){
+  .hero h1{margin-bottom:30px}
+  .hero-role{font-size:15px}
+  .hero-role span{font-size:12px}
+  .hero-summary{font-size:14px}
+  .hero-meta{font-size:8px}
+  .game-info b{font-size:13px}
+  .game-info small{font-size:9px}
+}
+/* Extra separation after the name in the opening view */
+.hero h1{margin-bottom:56px}
+@media(max-width:650px){.hero h1{margin-bottom:44px}}
