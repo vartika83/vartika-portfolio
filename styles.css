@@ -55,3 +55,92 @@ footer{font-size:10px}
 /* Extra separation after the name in the opening view */
 .hero h1{margin-bottom:56px}
 @media(max-width:650px){.hero h1{margin-bottom:44px}}
+
+/* Clear, application-ready platform history */
+.platform-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:stretch}
+.platform-card{min-width:0;padding:22px 24px;background:#222d27;border:1px solid #465348}
+.platform-card-playstation{grid-column:1 / -1;grid-row:1}
+.platform-heading{display:flex;align-items:center;gap:12px;padding-bottom:14px;margin-bottom:14px;border-bottom:1px solid #465348}
+.platform-heading>span{font:700 11px var(--body);color:#d0bc88}
+.platform-heading h3{margin:0;color:#f0ece2;font:700 22px var(--display);letter-spacing:-.035em}
+.game-list{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:9px}
+.game-list li{padding:9px 12px;border:1px solid #4b594e;background:#1b2520;color:#e8e5dc;font-size:14px;line-height:1.35}
+.console-games{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.platform-games{grid-template-columns:repeat(2,minmax(0,1fr))}
+.console-game{min-width:0;min-height:76px;display:flex;align-items:center;gap:11px;padding:8px;background:#1b2520;border:1px solid #3f4b42;color:#eee9de;font-size:13px;line-height:1.35}
+.console-game img{width:48px;height:60px;object-fit:cover;object-position:center;flex:none;background:#303b34}
+.console-game:nth-child(2) img{object-position:center}
+.console-game:nth-child(3) img{object-position:center}
+.console-game:nth-child(4) img{object-position:center}
+.console-game-text{min-height:52px;justify-content:center;padding:10px 12px;color:#e8e5dc;font-weight:600}
+.platform-card:hover{border-color:#687965}
+.site-header nav>a.game-nav{display:inline-flex;align-items:center;border:1px solid #8b7955;padding:8px 12px;color:#d6c28f;background:#202724}
+.site-header nav>a.game-nav:hover{background:#2c3930;color:#f1dfad}
+@media(max-width:850px){.console-games{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:650px){.site-header nav>a:not(.contact-nav){display:none}.site-header nav>a.game-nav{display:inline-flex!important;padding:7px 9px;font-size:10px}.platform-grid{grid-template-columns:1fr}.platform-card-playstation{grid-column:auto;grid-row:auto}.platform-card{padding:18px}.console-games,.platform-games{grid-template-columns:repeat(2,minmax(0,1fr))}.console-game{font-size:12px;gap:8px;padding:7px}.console-game img{width:40px;height:54px}.game-list li{font-size:13px}}
+@media(max-width:390px){.console-games{grid-template-columns:1fr 1fr}.console-game{font-size:11px}}
+
+/* Game History: curated visual shelf */
+.player{position:relative;overflow:hidden;background:radial-gradient(ellipse at 92% 8%,#41534280 0,transparent 35%),linear-gradient(145deg,#18231e,#141a17 72%);}
+.player:after{content:"";position:absolute;top:115px;right:-115px;width:280px;height:280px;border:1px solid #d0bc8833;border-radius:50%;pointer-events:none}
+.player .section-index{position:relative;z-index:1}
+.player-header{position:relative;z-index:1;display:flex;justify-content:space-between;align-items:end;margin-bottom:38px;gap:28px}
+.player-header h2{font-size:clamp(45px,6.2vw,76px);line-height:.99}
+.player-header h2 em{color:#d0bc88}
+.player-header>p{max-width:300px;margin:0 0 7px;padding:8px 0 8px 16px;border-left:2px solid #c5ad76;color:#c0c7bd;font-size:14px;line-height:1.6}
+.platform-grid{position:relative;z-index:1;gap:18px}
+.platform-card{position:relative;overflow:hidden;border-radius:13px;padding:21px;background:linear-gradient(150deg,#26312a,#1d2721 74%);border:1px solid #46564a;box-shadow:0 14px 32px #0003;transition:transform .22s ease,border-color .22s ease,box-shadow .22s ease}
+.platform-card:before{content:"";position:absolute;inset:0 0 auto;height:2px;background:linear-gradient(90deg,#c5ad76,transparent 80%)}
+.platform-card:hover{transform:translateY(-4px);border-color:#8a8d69;box-shadow:0 20px 42px #0005}
+.platform-card-playstation{grid-column:1 / -1;grid-row:1}
+.platform-heading{display:grid;grid-template-columns:42px 1fr auto;align-items:center;gap:13px;padding-bottom:17px;margin-bottom:17px;border-bottom:1px solid #49554a}
+.platform-heading .platform-number{font:800 28px/.9 var(--display);letter-spacing:-.06em;color:#c5ad76}
+.platform-heading>div small{display:block;margin-bottom:2px;color:#9ea998;font:700 8px var(--body);letter-spacing:.14em}
+.platform-heading h3{font-size:21px;line-height:1.2}
+.platform-count{padding:6px 9px;border:1px solid #596551;border-radius:99px;color:#d6c896;font:700 8px var(--body);letter-spacing:.09em;white-space:nowrap}
+.console-games{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.platform-games{grid-template-columns:repeat(2,minmax(0,1fr))}
+.console-game{display:grid;grid-template-rows:145px auto;align-content:start;gap:0;min-width:0;min-height:0;padding:0;overflow:hidden;border:1px solid #465348;border-radius:9px;background:#151c18;color:#f0ece2;font-size:13px;line-height:1.35;transition:transform .22s ease,border-color .22s ease,background .22s ease}
+.console-game:hover{transform:translateY(-3px);border-color:#c5ad76;background:#202b23}
+.console-game img{display:block;width:100%;height:145px;object-fit:cover;object-position:center;background:#101512;flex:none;transition:transform .35s ease,filter .25s ease}
+.console-game:hover img{transform:scale(1.035);filter:saturate(1.08)}
+.console-game img.game-art-logo{object-fit:contain;padding:7px;background:#121815}
+.console-game img.game-art-fit{object-fit:contain;padding:4px;background:#111714}
+.platform-card:nth-child(2):before{background:linear-gradient(90deg,#93aaa4,transparent 80%)}
+.platform-card:nth-child(3):before{background:linear-gradient(90deg,#d28468,transparent 80%)}
+.console-game>span{display:flex;align-items:center;min-height:49px;padding:10px 11px;font:700 12px/1.35 var(--display);letter-spacing:-.015em}
+.console-game-text{display:flex;align-self:stretch;justify-content:center;padding:0 12px}
+.console-game-text>span{text-align:center}
+@media(max-width:850px){.console-games{grid-template-columns:repeat(2,minmax(0,1fr))}.console-game,.console-game img{height:auto}.console-game{grid-template-rows:150px auto}.console-game img{height:150px}}
+@media(max-width:650px){.player-header{display:block;margin-bottom:27px}.player-header h2{font-size:48px}.player-header>p{margin-top:18px;max-width:360px}.platform-grid{grid-template-columns:1fr;gap:13px}.platform-card-playstation{grid-column:auto;grid-row:auto}.platform-card{padding:16px;border-radius:11px}.platform-heading{grid-template-columns:36px 1fr auto;gap:10px;padding-bottom:13px;margin-bottom:13px}.platform-heading .platform-number{font-size:24px}.platform-heading h3{font-size:19px}.platform-count{font-size:7px;padding:5px 7px}.console-games,.platform-games{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.console-game,.console-game img{height:auto}.console-game{grid-template-rows:128px auto}.console-game img{height:128px}.console-game>span{min-height:46px;padding:9px;font-size:11px}}
+@media(max-width:390px){.player-header h2{font-size:42px}.console-game{grid-template-rows:112px auto}.console-game img{height:112px}.console-game>span{font-size:10px}}
+@media(prefers-reduced-motion:reduce){.platform-card,.console-game,.console-game img{transition:none}}
+
+/* Recast the history as cinematic, horizontally browsable game shelves */
+.player{background:radial-gradient(ellipse at 78% 0%,#354637 0,transparent 34%),linear-gradient(160deg,#141b17 0%,#101512 72%)}
+.player-header{align-items:end;margin-bottom:43px}
+.player-header h2{font-size:clamp(48px,7vw,84px);max-width:760px}
+.player-header>p{max-width:285px;color:#c3c9be}
+.platform-grid{display:flex;flex-direction:column;gap:31px}
+.platform-card,.platform-card:hover{overflow:visible;padding:0;border:0;border-radius:0;background:transparent;box-shadow:none;transform:none}
+.platform-card:before{height:1px;inset:0 0 auto;background:linear-gradient(90deg,#bba46f9c 0,#54624d9c 40%,transparent 88%)}
+.platform-card:nth-child(2):before{background:linear-gradient(90deg,#92ada1 0,#54624d9c 40%,transparent 88%)}
+.platform-card:nth-child(3):before{background:linear-gradient(90deg,#d28468 0,#54624d9c 40%,transparent 88%)}
+.platform-heading{padding:18px 2px 13px;margin:0 0 10px;border-bottom:1px solid #445047}
+.platform-heading .platform-number{font-size:25px}
+.platform-count{border-color:#64705e;color:#e0d2aa;background:#1c241f}
+.console-games,.platform-games{display:flex;gap:15px;overflow-x:auto;overflow-y:hidden;padding:3px 3px 17px;scroll-snap-type:x mandatory;scrollbar-width:thin;scrollbar-color:#78836d #202923}
+.console-games::-webkit-scrollbar,.platform-games::-webkit-scrollbar{height:6px}
+.console-games::-webkit-scrollbar-track,.platform-games::-webkit-scrollbar-track{background:#202923;border-radius:6px}
+.console-games::-webkit-scrollbar-thumb,.platform-games::-webkit-scrollbar-thumb{background:#78836d;border-radius:6px}
+.console-game{position:relative;display:block;flex:0 0 clamp(172px,18vw,224px);height:284px;min-height:0;padding:0;overflow:hidden;border:1px solid #536052;border-radius:11px;background:#111714;scroll-snap-align:start;transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease}
+.console-game:hover{transform:translateY(-5px);border-color:#d0bc88;background:#111714;box-shadow:0 16px 32px #0008}
+.console-game img{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover;object-position:center;background:#111714;transition:transform .45s ease,filter .3s ease}
+.console-game:hover img{transform:scale(1.055);filter:saturate(1.12)}
+.console-game img.game-art-logo,.console-game img.game-art-fit{object-fit:contain;padding:0;background:#111714}
+.console-game>span{position:absolute;inset:auto 0 0;display:flex;align-items:end;min-height:94px;padding:35px 14px 14px;background:linear-gradient(0deg,#0a0e0cf5 0%,#0a0e0ccf 58%,transparent 100%);color:#f5f0e5;font:700 14px/1.3 var(--display);letter-spacing:-.025em;text-shadow:0 1px 8px #0008}
+.console-game:hover>span{color:#f0d99f}
+@media(max-width:850px){.console-game{flex-basis:190px;height:264px}}
+@media(max-width:650px){.player-header{margin-bottom:29px}.player-header h2{font-size:48px}.player-header>p{margin-top:17px;max-width:340px}.platform-grid{gap:24px}.platform-heading{grid-template-columns:34px 1fr auto;gap:10px;padding:14px 1px 11px}.platform-heading .platform-number{font-size:23px}.platform-heading h3{font-size:18px}.platform-heading>div small{font-size:7px}.platform-count{padding:5px 7px;font-size:7px}.console-games,.platform-games{gap:11px;padding-bottom:14px}.console-game{flex-basis:68vw;max-width:210px;height:260px}.console-game>span{font-size:13px}}
+@media(max-width:390px){.player-header h2{font-size:43px}.console-game{flex-basis:72vw;height:245px}}
+@media(prefers-reduced-motion:reduce){.console-game,.console-game img{scroll-behavior:auto;transition:none}}
